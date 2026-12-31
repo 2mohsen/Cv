@@ -1,17 +1,5 @@
 {
   "items": [
-    {
-      "company": "Behsa Corporation",
-      "title": "Marketing BOS",
-      "startDate": "December 2026",
-      "current": true,
-      "description": "Working with Business Operation Support (BOS) systems in a telecommunications environment.",
-      "responsibilities": [
-        "Working with BOS-related systems and processes.",
-        "Managing and tracking tasks through Jira.",
-        "Working with SQL databases to retrieve and analyze data.",
-        "Collaborating with team members to support operational activities."
-      ]
-    }
+    
   ]
 }
