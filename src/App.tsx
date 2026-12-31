@@ -51,11 +51,11 @@ function App() {
           {active==='certifications' && <Certificates/>}
           {active==='education' && <Education/>}
           {active==='contact' && <Contact/>}
-          <footer className="terminal-footer"><span><span className="prompt-green">●</span> SYSTEM NOMINAL</span><span>BUILT WITH REACT + TYPESCRIPT</span><span>IRAN <span className="footer-cursor">_</span></span></footer>
+          <footer className="terminal-footer"><span><span className="prompt-green">●</span> SYSTEM NOMINAL</span><span>Mohamadian</span><span>IRAN <span className="footer-cursor">_</span></span></footer>
         </div>
       </section>
     </div>
-    <div className="page-foot"><span>DESIGNED AS A TERMINAL. BUILT FOR PEOPLE.</span><span>2MOHSEN.IR <span className="foot-line"/></span></div>
+    <div className="page-foot"><span>UNFORTUNATELY Designed with AI!!</span><span>2MOHSEN.IR <span className="foot-line"/></span></div>
   </main>
 }
 
