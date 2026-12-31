@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "name": "Programming Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "C",
+        "Bash Script"
+      ]
+    },
+    {
+      "name": "Frameworks & Tools",
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "Git",
+        "Django",
+        "Nginx",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "items": [
+        "Linux (LPIC-1)"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "items": [
+        "Design Patterns",
+        "OOP",
+        "Data Structures and Algorithms",
+        "Agile Methodology"
+      ]
+    },
+    {
+      "name": "Other Skills",
+      "items": [
+        "Containerization",
+        "Networking"
+      ]
+    }
+  ]
+}

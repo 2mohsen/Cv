@@ -1,0 +1,20 @@
+{
+  "name": "Mohammad Mohammadian",
+  "shortName": "mohsen",
+  "title": "Computer Engineering · Linux & DevOps",
+  "location": "Iran",
+  "photo": "/images/profile-placeholder.svg",
+  "summary": "Computer Engineering student focused on Linux systems, automation, and containerized application deployment. Skilled in Linux, Bash scripting, Python, Docker, Docker Compose, and Git, with practical experience developing automation scripts and software projects.",
+  "specialties": [
+    "Linux Systems",
+    "DevOps",
+    "Automation",
+    "Open Source"
+  ],
+  "email": "moohamdiann@gmail.com",
+  "phone": "+98 9384401829",
+  "website": "https://2mohsen.ir",
+  "linkedin": "https://linkedin.com/in/mohamadiann",
+  "github": "https://github.com/2mohsen",
+  "cv": "/resume.pdf"
+}

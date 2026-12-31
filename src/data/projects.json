@@ -1,0 +1,65 @@
+{
+  "projects": [
+    {
+      "name": "v2RayN Installer",
+      "description": "A command-line utility that installs the latest version of v2rayN on Ubuntu automatically. It handles downloading the latest release, configuring the required runtime and dependencies, creating the desktop entry, and integrating the application with the system.",
+      "url": "https://github.com/2mohsen/v2rayN-installer",
+      "repository": "https://github.com/2mohsen/v2rayN-installer",
+      "technologies": [
+        "Ubuntu",
+        "Linux",
+        "Automation"
+      ],
+      "index": "01"
+    },
+    {
+      "name": "Automated Music Streaming Platform",
+      "description": "A serverless music platform that automates metadata extraction and media downloads from Telegram, stores music in GitHub repositories, and delivers it through a static radio-style website. Built using GitHub Actions and GitHub Pages.",
+      "url": "https://radio.2mohsen.ir",
+      "repository": "https://github.com/saidawan-radio/Saidawan-Radio",
+      "technologies": [
+        "GitHub Actions",
+        "GitHub Pages",
+        "Automation"
+      ],
+      "index": "02"
+    },
+    {
+      "name": "Introduction to DevOps",
+      "description": "A student project introducing DevOps, its core concepts, and its role in modern software development, with an overview of its applications in the software industry.",
+      "url": "https://devops.2mohsen.ir",
+      "repository": "",
+      "technologies": [
+        "DevOps",
+        "Documentation"
+      ],
+      "index": "03"
+    },
+    {
+      "name": "DevOps Infrastructure Stack",
+      "description": "Designed a containerized infrastructure environment using Docker Compose to orchestrate a Django application, PostgreSQL, Redis, RabbitMQ, and Sonatype Nexus Repository. Traefik provides reverse proxying, automatic HTTPS certificates, and domain-based routing.",
+      "url": "https://github.com/2mohsen/infrastructure-devops-project",
+      "repository": "https://github.com/2mohsen/infrastructure-devops-project",
+      "technologies": [
+        "Docker Compose",
+        "Django",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Traefik"
+      ],
+      "index": "04"
+    },
+    {
+      "name": "Tire Shop Management System",
+      "description": "A tire shop management system developed entirely in Python using OOP principles, including inheritance, polymorphism, and callbacks.",
+      "url": "https://github.com/2mohsen/Tire-Shop",
+      "repository": "https://github.com/2mohsen/Tire-Shop",
+      "technologies": [
+        "Python",
+        "OOP"
+      ],
+      "index": "05"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "certifications": [
+    {
+      "name": "Associate DevOps Engineer",
+      "organization": "Arvan Academy",
+      "date": "",
+      "link": ""
+    },
+    {
+      "name": "Linux LPIC-1 (Task-Oriented)",
+      "organization": "Quera",
+      "date": "",
+      "link": ""
+    },
+    {
+      "name": "Docker Essentials",
+      "organization": "Faradars",
+      "date": "",
+      "link": ""
+    },
+    {
+      "name": "Advanced Algorithmic Thinking and Data Structure",
+      "organization": "Quera",
+      "date": "",
+      "link": ""
+    },
+    {
+      "name": "Task-oriented Course in Design Patterns",
+      "organization": "Quera",
+      "date": "",
+      "link": ""
+    },
+    {
+      "name": "Service Management in Linux",
+      "organization": "Faradars",
+      "date": "",
+      "link": ""
+    },
+    {
+      "name": "Linux Management",
+      "organization": "Faradars",
+      "date": "",
+      "link": ""
+    }
+  ]
+}
